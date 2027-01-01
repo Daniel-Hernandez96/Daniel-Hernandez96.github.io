@@ -14,6 +14,6 @@ My personal site with data analysis and marketing projects, published with GitHu
 ## Adding a project
 
 1. Copy a `{ ... }` block inside `PROJECTS` in `data.js` and paste it at the top of the list.
-2. Update the text and remove the `sample: true` line.
+2. Update the text.
 3. Optionally upload a screenshot to `images/` and set its path in `image`.
 4. Commit the change. The site updates automatically.

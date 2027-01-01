@@ -5,57 +5,85 @@
 // ============================================================
 
 const PROFILE = {
-  name: "Your name",
-  headline: "Data analysis and marketing for better decisions",
+  name: "Daniel Hernandez",
+  headline: "Data analysis, automation and marketing",
   intro:
-    "A collection of my projects: the question I set out to answer, how I worked with the data and what I found.",
+    "I turn data from multiple sources into dashboards, KPIs and automated workflows that support business decisions.",
   about:
-    "Write two or three sentences about yourself: your background, the kind of problems you enjoy solving and what you are looking for now.",
-  tools: ["Excel", "SQL", "Python", "Power BI", "Google Analytics"],
+    "I am a freelance data and automation analyst based in Colombia, with 5+ years of experience working with transactional, financial and marketing data. I hold Google Professional Certificates in Business Intelligence and in Digital Marketing & E-commerce, and I am completing a degree in Marketing and Digital Business. I speak Spanish (native) and English (B2), and I am open to remote or hybrid roles.",
+  tools: [
+    "SQL Server", "PostgreSQL", "Python", "Advanced Excel", "Google Sheets",
+    "Power BI", "Looker Studio", "Tableau", "Google Analytics 4", "Google Tag Manager",
+    "BigQuery", "n8n", "Make", "Zapier", "Apps Script", "AppSheet", "OpenAI API",
+    "Supabase", "Microsoft Dynamics GP", "Zoho CRM"
+  ],
 
   // Contacto (esto será público en internet)
   email: "",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/daniel-hernandez1996",
   github: "",
   cv: "" // por ejemplo "cv.pdf", si subes el archivo junto a esta página
 };
 
 // Para agregar un proyecto: copia un bloque completo { ... },
 // pégalo arriba del todo y cambia los textos.
-// "sample: true" muestra el aviso de ejemplo. Bórralo en tus proyectos reales.
 const PROJECTS = [
   {
-    sample: true,
-    title: "Regional sales analysis",
+    title: "Employee turnover dashboard",
     category: "Data analysis",
-    date: "2026",
-    question: "Which regions and products explain the change in sales over the last year?",
-    result: "Summarize your main finding here in one sentence, with its figure.",
-    tools: ["SQL", "Power BI"],
-    image: "", // por ejemplo "images/sales.png"
-    code: "",  // enlace al repositorio
-    demo: ""   // enlace al tablero, informe o presentación
+    date: "Freelance project",
+    goal: "Give the team a clear view of employee turnover.",
+    work: "Built an interactive dashboard to monitor turnover KPIs.",
+    result: "",  // el resultado, si tienes una cifra
+    tools: [],   // por ejemplo ["Power BI", "SQL"]
+    image: "",   // por ejemplo "images/turnover.png"
+    code: "",    // enlace al repositorio
+    demo: ""     // enlace al tablero, informe o presentación
   },
   {
-    sample: true,
-    title: "Digital campaign performance",
-    category: "Marketing",
-    date: "2026",
-    question: "Which channels bring in customers at the lowest cost, and where should budget move?",
-    result: "Describe here what you recommended and what changed because of it.",
-    tools: ["Google Analytics", "Excel"],
+    title: "Commission payment automation",
+    category: "Automation",
+    date: "In-house project",
+    goal: "Speed up the processing of commission payments to third parties.",
+    work: "Helped automate the payment workflow, replacing manual steps.",
+    result: "Shorter payment processing times.",
+    tools: ["Google Sheets", "Python"],
     image: "",
     code: "",
     demo: ""
   },
   {
-    sample: true,
-    title: "Customer segmentation",
-    category: "Data analysis",
-    date: "2026",
-    question: "Which customer groups emerge from purchase frequency and value?",
-    result: "Describe here the groups you found and how to approach each one.",
-    tools: ["Python", "pandas"],
+    title: "Ad campaign performance and ROI",
+    category: "Marketing",
+    date: "Freelance project",
+    goal: "Understand the return on paid advertising.",
+    work: "Analyze the performance and ROI of Google Ads and Meta Ads campaigns.",
+    result: "",
+    tools: ["Google Ads", "Meta Ads"],
+    image: "",
+    code: "",
+    demo: ""
+  },
+  {
+    title: "WhatsApp agent for inventory management",
+    category: "Automation",
+    date: "Freelance project",
+    goal: "Simplify inventory management for a German company.",
+    work: "Automated inventory management through a WhatsApp agent.",
+    result: "",
+    tools: [],
+    image: "",
+    code: "",
+    demo: ""
+  },
+  {
+    title: "WhatsApp agent for customer support",
+    category: "Automation",
+    date: "Freelance project",
+    goal: "Automate the first level of customer support.",
+    work: "Developed a WhatsApp agent that answers with real-time database information and company manuals.",
+    result: "",
+    tools: [],
     image: "",
     code: "",
     demo: ""

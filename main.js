@@ -35,27 +35,21 @@
      <g fill="#8fd0d2" fill-opacity=".6">${puntos}</g>
      <path d="${trazo}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`;
 
-  // Dibujo para los proyectos que aún no tienen imagen
-  const relleno = p => {
-    const barras = [0, 1, 2, 3, 4, 5].map(i => {
-      const h = 35 + azar(p.title.length * 7 + i) * 105;
-      return `<rect x="${44 + i * 40}" y="${170 - h}" width="28" height="${h}"/>`;
-    }).join("");
-    return `<svg viewBox="0 0 320 200" aria-hidden="true"><g fill="#0b5d63" fill-opacity=".75">${barras}</g><path d="M30 170H290" stroke="#0b5d63" stroke-width="2"/></svg>`;
-  };
-
   const tarjeta = p => `<article>
-    ${p.image ? `<img src="${esc(p.image)}" alt="Preview of ${esc(p.title)}" loading="lazy">` : relleno(p)}
     <div>
-      <p class="dato">${[p.category, p.date, p.sample && "sample project"].filter(Boolean).map(esc).join(", ")}</p>
+      <p class="dato">${[p.category, p.date].filter(Boolean).map(esc).join(", ")}</p>
       <h3>${esc(p.title)}</h3>
-      ${p.question ? `<p><strong>Question:</strong> ${esc(p.question)}</p>` : ""}
+      ${p.image ? `<img src="${esc(p.image)}" alt="Preview of ${esc(p.title)}" loading="lazy">` : ""}
+    </div>
+    <div>
+      ${p.goal ? `<p><strong>Goal:</strong> ${esc(p.goal)}</p>` : ""}
+      ${p.work ? `<p><strong>What I did:</strong> ${esc(p.work)}</p>` : ""}
       ${p.result ? `<p><strong>Result:</strong> ${esc(p.result)}</p>` : ""}
       ${p.tools?.length ? `<p><strong>Tools:</strong> ${esc(p.tools.join(", "))}</p>` : ""}
-      <div class="links">
+      ${p.demo || p.code ? `<div class="links">
         ${p.demo ? `<a href="${esc(p.demo)}">View project</a>` : ""}
         ${p.code ? `<a href="${esc(p.code)}">View code</a>` : ""}
-      </div>
+      </div>` : ""}
     </div></article>`;
 
   const categorias = ["All", ...new Set(PROJECTS.map(p => p.category).filter(Boolean))];
