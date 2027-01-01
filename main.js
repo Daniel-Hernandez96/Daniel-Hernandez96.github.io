@@ -35,6 +35,28 @@
      <g fill="#8fd0d2" fill-opacity=".6">${puntos}</g>
      <path d="${trazo}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`;
 
+  // Video de la portada: muestra la miniatura y carga YouTube solo al pulsarla
+  const idVideo = (String(PROFILE.video ?? "").match(/(?:youtu\.be\/|[?&]v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
+  if (idVideo) {
+    const figura = document.createElement("figure");
+    figura.className = "video";
+    figura.innerHTML = `<button type="button" aria-label="Play video: ${esc(PROFILE.videoTitle)}">
+        <img src="${esc(PROFILE.videoCover)}" alt="">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="#0b5d63"/><path d="M31 23v34l28-17z" fill="#fff"/></svg>
+      </button>
+      <figcaption>${esc(PROFILE.videoTitle)}</figcaption>`;
+    figura.querySelector("button").onclick = e => {
+      const marco = document.createElement("iframe");
+      marco.src = `https://www.youtube-nocookie.com/embed/${idVideo}?autoplay=1&rel=0`;
+      marco.title = PROFILE.videoTitle;
+      marco.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      marco.referrerPolicy = "strict-origin-when-cross-origin";
+      marco.allowFullscreen = true;
+      e.currentTarget.replaceWith(marco);
+      marco.focus();
+    };
+    $("dibujo").replaceWith(figura);
+  }
   const tarjeta = p => `<article>
     <div>
       <p class="dato">${[p.category, p.date].filter(Boolean).map(esc).join(", ")}</p>

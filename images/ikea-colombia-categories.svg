@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#14161a">
+  <title>IKEA Colombia: number of products in the seven largest categories</title>
+  <rect width="480" height="300" fill="#eef5f5"/>
+  <text x="16" y="31" font-size="19" font-weight="600">Products in the 7 largest categories</text>
+  <g text-anchor="end">
+    <text x="196" y="68">Storage</text>
+    <text x="196" y="103">Tableware, cooking</text>
+    <text x="196" y="138">Beds, mattresses</text>
+    <text x="196" y="173">Decoration</text>
+    <text x="196" y="208">Kitchen, appliances</text>
+    <text x="196" y="243">Bathroom</text>
+    <text x="196" y="278">Tables, chairs</text>
+  </g>
+  <g fill="#0b5d63">
+    <path d="M206 51h206a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 86h102a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 121h74a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 156h71a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 191h62a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 226h45a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+    <path d="M206 261h44.500a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H206z"/>
+  </g>
+  <g font-weight="600">
+    <text x="424" y="68">1,234</text>
+    <text x="320" y="103">624</text>
+    <text x="292" y="138">459</text>
+    <text x="289" y="173">443</text>
+    <text x="280" y="208">385</text>
+    <text x="263" y="243">290</text>
+    <text x="263" y="278">285</text>
+  </g>
+</svg>

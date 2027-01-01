@@ -18,6 +18,12 @@ const PROFILE = {
     "Supabase", "Microsoft Dynamics GP", "Zoho CRM"
   ],
 
+  // Video de la portada: pega el enlace de YouTube en "video".
+  // Si lo dejas vacío, se muestra el dibujo de puntos.
+  video: "",
+  videoTitle: "Case study: Meta Ads campaign for a toy store (2 min)",
+  videoCover: "images/video-cover.png",
+
   // Contacto (esto será público en internet)
   email: "",
   linkedin: "https://www.linkedin.com/in/daniel-hernandez1996",
@@ -28,6 +34,30 @@ const PROFILE = {
 // Para agregar un proyecto: copia un bloque completo { ... },
 // pégalo arriba del todo y cambia los textos.
 const PROJECTS = [
+  {
+    title: "Meta Ads campaign for a toy store in Malta",
+    category: "Marketing",
+    date: "2026, freelance project",
+    goal: "Bring local customers to the store's website with a small budget.",
+    work: "Defined the buyer persona, focused the ads only on Malta and ran the campaign with a budget of €5 a day.",
+    result: "1,556 page visits at about €0.08 each and more than 28,000 people reached, with a total spend of €132. Online sales could not be measured because the pixel was not connected, so my main lesson was to set up tracking before launch.",
+    tools: ["Meta Ads Manager"],
+    image: "",
+    code: "",
+    demo: "" // aquí va el enlace de tu video cuando lo grabes
+  },
+  {
+    title: "IKEA product catalog analysis: Colombia",
+    category: "Data analysis",
+    date: "2026, personal project",
+    goal: "Understand which categories make up IKEA's catalog in Colombia and how their prices compare.",
+    work: "Explored a public Kaggle dataset of 401,046 product records from 46 countries, filtered the 5,181 products listed in Colombia, cleaned the rating fields and compared 21 categories by size, price and customer ratings.",
+    result: "Storage is the largest category, with 1,234 products (24% of the catalog). Sofas and armchairs have the highest median price, about COP 1,000,000, compared with COP 130,000 for the catalog as a whole.",
+    tools: ["Python", "pandas", "Kaggle"],
+    image: "images/ikea-colombia-categories.svg",
+    code: "https://www.kaggle.com/code/danielhernandez96/analisis",
+    demo: ""
+  },
   {
     title: "Employee turnover dashboard",
     category: "Data analysis",
@@ -46,8 +76,8 @@ const PROJECTS = [
     date: "In-house project",
     goal: "Speed up the processing of commission payments to third parties.",
     work: "Helped automate the payment workflow, replacing manual steps.",
-    result: "Shorter payment processing times.",
-    tools: ["Google Sheets", "Python"],
+    result: "Cut the process from 3 days to 15 minutes.",
+    tools: ["Google Sheets", "SQL Server"],
     image: "",
     code: "",
     demo: ""
