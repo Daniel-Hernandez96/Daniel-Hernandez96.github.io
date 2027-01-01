@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project portfolio</title>
+<meta name="description" content="Portfolio of data analysis and marketing projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="band">
+  <a class="marca" href="#inicio" data-nombre></a>
+  <nav aria-label="Main">
+    <a href="#proyectos">Projects</a>
+    <a href="#sobre-mi">About</a>
+    <a href="#contacto">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="band portada" id="inicio">
+    <div>
+      <h1 id="titular"></h1>
+      <p id="presentacion"></p>
+      <a class="boton" href="#proyectos">View projects</a>
+    </div>
+    <svg viewBox="0 0 560 420" aria-hidden="true" id="dibujo"></svg>
+  </section>
+
+  <section class="band" id="proyectos">
+    <h2>Projects</h2>
+    <div class="filtros" id="filtros" role="group" aria-label="Filter by category"></div>
+    <div id="lista"></div>
+  </section>
+
+  <section class="band sobre" id="sobre-mi">
+    <h2>About</h2>
+    <div>
+      <p id="sobre-texto"></p>
+      <h3>Tools</h3>
+      <p id="herramientas"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="band" id="contacto">
+  <h2>Contact</h2>
+  <div id="enlaces"></div>
+  <small data-nombre></small>
+</footer>
+
+<noscript>This page needs JavaScript to show the projects.</noscript>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
